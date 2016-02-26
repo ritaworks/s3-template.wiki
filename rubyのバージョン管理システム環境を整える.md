@@ -30,7 +30,9 @@
 
 15. $ rbenv exec gem install bundlerと入力してx.x.xバージョンのrubyに対してgemパッケージマネージャであるbunderをインストール。
 
-16. 完了
+16. $ rbenv rehashと入力してbundlerのリンクを設定する。
+
+17. 完了
 
 
 
