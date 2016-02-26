@@ -1,2 +1,3 @@
 ### Sass
 - [Sass環境を整える](https://github.com/neocryses/s3-template/wiki/Sass%E7%92%B0%E5%A2%83%E3%82%92%E6%95%B4%E3%81%88%E3%82%8B "Sass環境を整える")
+    - [Rubyのバージョン管理システム環境を整える](https://github.com/neocryses/s3-template/wiki/ruby%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E7%92%B0%E5%A2%83%E3%82%92%E6%95%B4%E3%81%88%E3%82%8B "Rubyのバージョン管理システム環境を整える")
