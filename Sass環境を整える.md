@@ -1,4 +1,4 @@
-## Macの場合
+### Macの場合
 
 1. 下記URLからKoalaをダウンロード
 http://koala-app.com/
@@ -7,7 +7,7 @@ http://koala-app.com/
 
 3. 完了
 
-## Windowsの場合
+### Windowsの場合
 <small>（フォルダ名に日本語を絶対に使うことは無いというのであればステップ5〜7はスキップ）</small>
 
 1. 下記URLからRuby 2.2.4をダウンロード 
