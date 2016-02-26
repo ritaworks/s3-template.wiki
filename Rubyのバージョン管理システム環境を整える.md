@@ -20,7 +20,7 @@
 
 9. $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profileと入力して環境変数値にPATHを通す。
 
-10. $ echo 'eval "$(rbenv init - zsh)"' >> ~/.bash_profileと入力してrbenvにルビー管理させられるようにする。
+10. $ echo 'eval "$(rbenv init - bash)"' >> ~/.bash_profileと入力してrbenvにルビー管理させられるようにする。
 
 12. $ source .bash_profileと入力してステップ8、9、10、で行った設定を読み込む。
 
