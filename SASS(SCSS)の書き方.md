@@ -132,3 +132,36 @@ p {
   }
 }
 ```
+
+#### mixinの使い方
+
+* 作成方法
+```scss
+//初期値を設定することができる
+@mixin border($color:#666) {
+  border-bottom: 1px solid $color;
+}
+```
+
+* 使用方法
+
+```scss
+#header {
+  @include border; //通常の呼び出し
+
+  #gnav {
+    overflow: hidden;
+    @include border(#999); //初期値を上書きして呼び出す
+  }
+}
+```
+```css
+#header {
+  border-bottom: 1px solid #666666;
+}
+
+#header #gnav {
+  overflow: hidden;
+  border-bottom: 1px solid #999999;
+}
+```
