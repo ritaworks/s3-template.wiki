@@ -4,7 +4,7 @@
 
 #### ダメな例
 
-```|html
+```html
 <ul class="news-list">
   <li>
     <a href="#"><img src="img/img01.jpg" style="width: 100%;"></a>
@@ -15,7 +15,7 @@
 
 #### 良い例
 
-```|html
+```html
 <ul class="news-list">
   <li>
     <a href="#"><img src="img/img01.jpg" ></a>
@@ -25,6 +25,8 @@
 ```
 
 #### 独自タグに置き換えたもの
+
+```html
 {% NEWSAREA %}
 <ul class="news-list">
   {% PAGES %}
@@ -35,3 +37,4 @@
   {% /PAGES %}
 </ul>
 {% /NEWSAREA %}
+```
