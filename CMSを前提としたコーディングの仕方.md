@@ -71,3 +71,71 @@
   </tr>
 </table>
 ```
+
+#### 良い例
+
+```html
+<table class="table01">
+  <tr>
+    <th>お名前</th>
+    <td><input type="text" id="FORM_INPUT_INQ01"></td>
+  </tr>
+  <tr>
+    <th>ふりがな</th>
+    <td><input type="text" id="FORM_INPUT_INQ02"></td>
+  </tr>
+  <tr>
+    <th>メールアドレス</th>
+    <td><input type="text" id="FORM_INPUT_INQ03"></td>
+  </tr>
+  <tr>
+    <th>お問い合わせ種別</th>
+    <td>
+　　　　　　　　　　<label><input type="radio" id="FORM_INPUT_INQ04_0">資料請求</label>
+　　　　　　　　　　<label><input type="radio" id="FORM_INPUT_INQ04_1">ご質問</label>
+     <label><input type="radio" id="FORM_INPUT_INQ04_2">その他</label>
+    </td>
+  </tr>
+  <tr>
+    <th>自由入力欄</th>
+    <td><textarea  id="FORM_INPUT_INQ05"></textarea></td>
+  </tr>
+</table>
+```
+
+フォームの独自タグは、特有のidが付与されるので、
+
+```css
+#FORM_INPUT_INQ01 {
+  width: 600px;
+}
+```
+
+のようにstyleを設定する
+
+#### 独自タグで置き換えたもの
+
+```html
+<table class="table01">
+  <tr>
+    <th>{% FORM_LABEL_INQ01 %}</th>
+    <td>{% FORM_INPUT_INQ01 %}</td>
+  </tr>
+  <tr>
+    <th>{% FORM_LABEL_INQ02 %}</th>
+    <td>{% FORM_INPUT_INQ02 %}</td>
+  </tr>
+  <tr>
+    <th>{% FORM_LABEL_INQ03 %}</th>
+    <td>{% FORM_INPUT_INQ03 %}</td>
+  </tr>
+  <tr>
+    <th>{% FORM_LABEL_INQ04 %}</th>
+    <td>{% FORM_INPUT_INQ04 %}</td>
+  </tr>
+  <tr>
+    <th>{% FORM_LABEL_INQ05 %}</th>
+    <td>{% FORM_INPUT_INQ05 %}</td>
+  </tr>
+</table>
+```
