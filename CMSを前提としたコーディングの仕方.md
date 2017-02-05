@@ -7,7 +7,7 @@
 ```html
 <ul class="news-list">
   <li>
-    <a href="#"><img src="img/img01.jpg" style="width: 100%;"></a>
+    <a href="#"><img src="img/img01.jpg" class="w100"></a>
     <p><a href="#">お知らせのタイトルが入ります。</a></p>
   </li>
 </ul>
@@ -37,4 +37,37 @@
   {% /PAGES %}
 </ul>
 {% /NEWSAREA %}
+```
+
+### お問い合わせ
+
+#### 悪い例
+
+```html
+<table class="table01">
+  <tr>
+    <th>お名前</th>
+    <td><input type="text" style="width: 600px;"></td>
+  </tr>
+  <tr>
+    <th>ふりがな</th>
+    <td><input type="text" style="width: 600px;"></td>
+  </tr>
+  <tr>
+    <th>メールアドレス</th>
+    <td><input type="text" style="width: 600px;"></td>
+  </tr>
+  <tr>
+    <th>お問い合わせ種別</th>
+    <td>
+　　　　　　　　　　<label><input type="radio">資料請求</label>
+　　　　　　　　　　<label><input type="radio">ご質問</label>
+     <label><input type="radio">その他</label>
+    </td>
+  </tr>
+  <tr>
+    <th>自由入力欄</th>
+    <td><textarea style="width: 100%; height: 140px;"></textarea></td>
+  </tr>
+</table>
 ```
