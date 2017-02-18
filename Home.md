@@ -7,7 +7,6 @@
 - [マウスオーバー時の処理](https://github.com/natrin/s3-template/wiki/%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E6%99%82%E3%81%AE%E5%87%A6%E7%90%86 "マウスオーバー時の処理")
 - [CMS内エディタ用クラスの記述ルール](https://github.com/natrin/s3-template/wiki/CMS%E5%86%85%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%AE%E8%A8%98%E8%BF%B0%E3%83%AB%E3%83%BC%E3%83%AB "CMS内エディタ用クラスの記述ルール")
 - [一般的な書式ルール](https://github.com/natrin/s3-template/wiki/%E4%B8%80%E8%88%AC%E7%9A%84%E3%81%AA%E6%9B%B8%E5%BC%8F%E3%83%AB%E3%83%BC%E3%83%AB "一般的な書式ルール")
-- [ID,クラスの記述ルール](https://github.com/natrin/s3-template/wiki/ID,%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%AE%E8%A8%98%E8%BF%B0%E3%83%AB%E3%83%BC%E3%83%AB "ID,クラスの記述ルール")
 
 ### 追加分
 
