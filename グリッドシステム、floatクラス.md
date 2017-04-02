@@ -3,9 +3,9 @@
 [外部ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-grid/)
 
 ## float
-.floatは２つ以上の要素を横に並べる際に使います。
-.left-boxは左に寄せるためのクラスです。
-.right-boxは右に寄せるためのクラスです。
+.floatは２つ以上の要素を横に並べる際に使います。<br>
+.left-boxは左に寄せるためのクラスです。<br>
+.right-boxは右に寄せるためのクラスです。<br>
 レスポンシブ時はコードの順番によって上下の関係が決まります。
 
 ```html
