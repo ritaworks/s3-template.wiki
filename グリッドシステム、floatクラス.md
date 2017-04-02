@@ -3,7 +3,6 @@
 [外部ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-grid/)
 
 ## float
-[外部ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-float/)
 .floatは２つ以上の要素を横に並べる際に使います。
 .left-boxは左に寄せるためのクラスです。
 .right-boxは右に寄せるためのクラスです。
@@ -34,3 +33,4 @@
   </div>
 </div>
 ```
+[確認ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-float/)
