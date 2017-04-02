@@ -19,7 +19,8 @@
 </div>
 ```
 
-また、３つ以上のものを並べることも可能です。
+また、３つ以上のものを並べることも可能です。<br>
+同方向のfloatを当てる場合はmarginを使い、余白を作成してください。
 ```html
 <div class="float">
   <div class="left-box mr25" style="width: 325px;">
