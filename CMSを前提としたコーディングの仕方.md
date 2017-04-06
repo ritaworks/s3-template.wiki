@@ -1,5 +1,30 @@
 ## 独自タグに置き換わるものなどにstyleやclassを指定しない
 
+### クラスのネスト
+
+#### ダメな例
+
+```scss
+.l-main {
+  margin: 20px 0 60px;
+  .box {
+    border: 1px solid $gray;
+    padding: 10px;
+  }
+}
+```
+
+#### 良い例
+```scss
+.l-main {
+  margin: 20px 0 60px;
+}
+.box {
+  border: 1px solid $gray;
+  padding: 10px;
+}
+```
+
 ### お知らせなど
 
 #### ダメな例
