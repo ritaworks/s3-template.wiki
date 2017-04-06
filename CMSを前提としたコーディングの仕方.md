@@ -1,39 +1,5 @@
 ## 独自タグに置き換わるものなどにstyleやclassを指定しない
 
-### クラスのネスト
-
-#### ダメな例
-
-```scss
-.l-main {
-  margin: 20px 0 60px;
-  .box {
-    border: 1px solid $gray;
-    padding: 10px;
-  }
-}
-```
-
-#### 良い例
-```scss
-.l-main {
-  margin: 20px 0 60px;
-}
-.box {
-  border: 1px solid $gray;
-  padding: 10px;
-}
-```
-cmsのエディター内では
-```css
-.l-main
-.l-page
-.l-side
-```
-のクラスで囲まれることはないので実際の表示では綺麗に表示されていても<br>
-エディターではstyleが設定させません。
-
-
 ### お知らせなど
 
 #### ダメな例
@@ -173,3 +139,37 @@ cmsのエディター内では
   </tr>
 </table>
 ```
+
+
+## クラスのネスト
+
+#### ダメな例
+
+```scss
+.l-main {
+  margin: 20px 0 60px;
+  .box {
+    border: 1px solid $gray;
+    padding: 10px;
+  }
+}
+```
+
+#### 良い例
+```scss
+.l-main {
+  margin: 20px 0 60px;
+}
+.box {
+  border: 1px solid $gray;
+  padding: 10px;
+}
+```
+cmsのエディター内では
+```css
+.l-main
+.l-page
+.l-side
+```
+のクラスで囲まれることはないので実際の表示では綺麗に表示されていても<br>
+エディターではstyleが設定されません。
