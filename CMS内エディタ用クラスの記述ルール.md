@@ -1,7 +1,6 @@
 ## button,table等の記述ルール
 
-CMS利用者を考慮する。<br>
-button,tableはclass単体で動くようにする。
+button,tableはclass単体でデザインが付与されるようにコーディングをおこなう。
 
 ```html
 <a class="button01">button01</a>
@@ -28,7 +27,7 @@ h1 {font-size:16px;}
 
 ```
 
-h3以降の見出しに関してはclassを当てずに動くようにする。<br>
+h3以降の見出しに関してはclassを当てなくてもデザインが付与されるようにする。<br>
 なお、直下に来る要素との空きも予め設定しておく。
 ```html
 <h3>h3</h3>
