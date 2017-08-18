@@ -134,6 +134,31 @@ p {
 
 
 ## 変数の使い方
+css
+```css
+a {
+  color: #00ccff;
+}
+.btn {
+  background-color: #00ccff;
+}
+.box {
+  border: solid 1px #00ccff;
+}
+```
+sass(scss)
+```sass
+$blue: #00ccff;
+a {
+  color: $blue;
+}
+.btn {
+  background-color: $blue
+}
+.box {
+  border: solid 1px $blue;
+}
+```
 
 
 ## extendの使い方
