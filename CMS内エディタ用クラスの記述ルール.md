@@ -1,5 +1,4 @@
-## CMS内エディタ用クラスのルール
-### button,table等の記述ルール
+## button,table等の記述ルール
 
 CMS利用者を考慮する。<br>
 button,tableはclass単体で動くようにする。
@@ -14,7 +13,7 @@ button,tableはclass単体で動くようにする。
   </tr>
 </table>
 ```
-### h●の記述ルール
+## h●の記述ルール
 
 h1はCMS組込時独自タグを使用する。<br>
 &lt;h1&gt;〜〜〜&lt;/h1&gt;の様式で吐き出される為<br>
