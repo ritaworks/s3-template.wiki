@@ -134,6 +134,7 @@ p {
 
 
 ## 変数の使い方
+変数は予め任意の名前で定義しておくことで任意の場所で呼び出すことが出来ます。<br>
 
 css
 ```css
@@ -160,17 +161,51 @@ a {
   border: solid 1px $blue;
 }
 ```
-上記のように、変数は予め任意の名前で定義しておくことで任意の場所で呼び出すことが出来ます。
 
 
 ## extendの使い方
+定義しているスタイルを継承する。<br>
+コンパイルすると、セレクタがグループ化される。<br>
+
+sass(scss)
+```sass
+.box {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #ccc;
+  p {
+    line-height: 1.3;
+  }
+}
+.contents-box {
+  @extend .box;
+  background-color: #eee;
+}
+```
+css
+```css
+.box, .contents-box {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #ccc;
+}
+.box p, .contents-box p {
+  line-height: 1.3;
+}
+.contents-box {
+  background-color: #eee;
+}
+```
 
 
 ## mixinの使い方
+引数を使うことができる。<br>
+初期値を設定しておくことも可能。<br>
+定義しても、@includeで呼び出さないと使えない。<br>
 
 ### 作成方法
 ```scss
-//初期値を設定することができる
+//初期値を設定
 @mixin border($color:#666) {
   border-bottom: 1px solid $color;
 }
