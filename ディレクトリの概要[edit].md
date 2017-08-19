@@ -1,5 +1,5 @@
 ## ファイル構造
-
+![](http://media-sweet.heteml.jp/test/template-example/images/directory.jpg)
 ```vbs
 ▾ user/
   ▾ media/THEME-NAME/
