@@ -1,5 +1,4 @@
 ## ファイル構造
-![](http://media-sweet.heteml.jp/test/template-example/images/directory.jpg)
 ```vbs
 ▾ user/
   ▾ media/THEME-NAME/
@@ -50,6 +49,8 @@
   index.html
   README.md
 ```
+[ディレクトリ図](http://media-sweet.heteml.jp/test/template-example/images/directory.jpg)
+
 ## SASSディレクトリ説明
 
 **core**
