@@ -1,4 +1,5 @@
-##ファイル構造
+## ファイル構造
+
 ```vbs
 ▾ user/
   ▾ media/THEME-NAME/
