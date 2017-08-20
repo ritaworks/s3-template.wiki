@@ -50,7 +50,7 @@ s3-template/
 └── README.md
 ```
 
-## SASSディレクトリ説明
+## ディレクトリ説明
 ```html
 s3-template/
 └── user/
