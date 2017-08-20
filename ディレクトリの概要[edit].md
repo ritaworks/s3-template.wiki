@@ -1,53 +1,53 @@
 ## ファイル構造
 ```vbs
-▾ user/
-  ▾ media/THEME-NAME/
-    ▾ common/ '共通で使う画像を格納'
-    ▾ layout/
-      ▾ footer/ 'footerで使う画像を格納'
-      ▾ header/ 'headerで使う画像を格納'
-      ▾ side/ 'sideで使う画像を格納'
-    ▾ page/ '各ページで使う画像を格納（urlでファイルを作成）'
-  ▾ theme/THEME-NAME/
-    ▾ media/
-      ▾ css/
-          import.css　'コンパイル後に生成される'
-      ▾ img/ 'backgroundで使う画像を格納'
-      ▾ js/
-          common.js '共通で使うjsを記載する'
-      ▾ sass/
-        ▾ base/
-            _base.scss 'setting.scssで設定した値をbody等に反映する'
-            _cms.scss 'cmsを使用する場合のみ使用、cms内のcss設定などを行う'
-        ▾ core/
-          ▾ mixins/
-              _utility.scss 'mixinが設定されている'
-              _grid-system.scss 'グリッドシステム用のmixinが記載されている'
-            _class.scss 'gridや、float以外の汎用性のあるクラスの記載がされている'
-            _core.scss 'reset.cssと同義'
-            _float.scss 'floatのクラスを生成'
-            _grid.scss 'グリッドシステム用のクラスを生成'
-        ▾ module/ 'import.scssでコメントアウト状態なので、使用する場合はコメントアウトは外す'
-          ▾ button/
-              _button01.scss
-              _button02.scss
-          ▾ pager/
-              _pager01.scss　'.pager01クラスを作成する'
-              _pager02.scss　'.pager02クラスを作成する'
-            _img-cover.scss　'現状使われていません'
-        ▾ style/
-            _common.scss '汎用性のあるクラスを記載する'
-            _editor.scss 'CMSのエディター用のクラスをここに書いていく'
-            _style.scss　'スタイルを追加する基本的なファイル'
-            _variable.scss '変数を追加するファイル、クラスは追加しないで下さい'
-          _settings.scss 'mixin等で使用する変数などが記載されている、デフォルトのフォントサイズを変える場合はこのファイルで行う'
-          import.scss '上記のファイルを全て含んだcssファイルを生成するために使用する'
-      config.php 'CMSの設定ファイル'
-      preview.png 'CMSのpreview画像'
-  Gemfile
-  Gemfile.lock
-  index.html
-  README.md
+s3-template/
+├── index.html
+├── user/
+│   ├── media/
+│   │   └── THEME-NAME/
+│   │       ├── page/
+│   │       ├── common/
+│   │       └── layout/
+│   │           ├── footer/
+│   │           ├── header/
+│   │           └── side/
+│   └── theme/
+│       └── THEME-NAME/
+│           ├── config.php/
+│           ├── preview.png/
+│           └── media/
+│               ├── img/
+│               ├── js/
+│               │   ├── common.js
+│               │   └── module/
+│               │       └── ****.js
+│               └── sass/
+│                   ├── import.scss
+│                   ├── _settings.scss
+│                   ├── module/
+│                   │   └── ****.scss
+│                   ├── base/
+│                   │   ├── _base.scss
+│                   │   └── _cms.scss
+│                   ├── core/
+│                   │   ├── _class.scss
+│                   │   ├── _core.scss
+│                   │   ├── _float.scss
+│                   │   ├── _grid.scss
+│                   │   └── mixins/
+│                   │       ├── _utility.scss
+│                   │       └── _grid-system.scss
+│                   └── style/
+│                       ├── _common.scss
+│                       ├── _editor.scss
+│                       ├── _style.scss
+│                       └── _variable.scss
+├── Gemfile
+├── Gemfile.lock
+├── koala-config.json
+├── mac_init
+├── mac_root_relative
+└── README.md
 ```
 [ディレクトリ図](http://media-sweet.heteml.jp/test/template-example/images/directory.jpg)
 
