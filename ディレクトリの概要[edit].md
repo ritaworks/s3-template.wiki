@@ -49,7 +49,6 @@ s3-template/
 ├── mac_root_relative
 └── README.md
 ```
-[ディレクトリ図](http://media-sweet.heteml.jp/test/template-example/images/directory.jpg)
 
 ## SASSディレクトリ説明
 
