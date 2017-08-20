@@ -1,6 +1,44 @@
 ## グリッド
+.rowクラスで囲みます また、中の要素はclass=”col{columns}-{prefix}”で設定します。(PCはprefixの指定は不要) .rowの中のcolumnsは合計12です。12を超えたものに関しては下に落ちますので注意してください。
+（columnsの合計値/user/theme/THEME-NAME/media/sass/_settings.scssで変更可能です。）
+レスポンシブ時はコードの上にあるものがそのまま上になります。
+```html
+<div class="row">
+  <div class="col1">
+    col1
+  </div>
+  <div class="col2">
+    col2
+  </div>
+  <div class="col3">
+    col3
+  </div>
+  <div class="col6">
+    col6
+  </div>
+</div>
+```
 
-[外部ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-grid/)
+横幅がタブレット以下の指定はcolX-tbを、
+スマートフォン以下の指定はcoxX-spを指定してください。
+Xは任意の数
+基本はタブレット指定で構いません。
+```html
+<div class="row">
+  <div class="col4 col12-tb">
+    col4 col12-tb
+  </div>
+  <div class="col4 col12-tb">
+    col4 col12-tb
+  </div>
+  <div class="col4 col12-tb">
+    col4 col12-tb
+  </div>
+ </div>
+```
+
+その他説明は下記urlから確認してください。
+[確認ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-grid/)
 
 ## float
 .floatは２つ以上の要素を横に並べる際に使います。<br>
