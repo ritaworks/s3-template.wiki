@@ -5,12 +5,12 @@ s3-template/
 ├── user/
 │   ├── media/
 │   │   └── THEME-NAME/
-│   │       ├── page/
-│   │       ├── common/
+│   │       ├── page/（各ページで使う画像を格納）
+│   │       ├── common/（共通で使う画像を格納）
 │   │       └── layout/
-│   │           ├── footer/
-│   │           ├── header/
-│   │           └── side/
+│   │           ├── footer/（フッターで使う画像を格納）
+│   │           ├── header/（ヘッダーで使う画像を格納）
+│   │           └── side/（カラムで使う画像を格納）
 │   └── theme/
 │       └── THEME-NAME/
 │           ├── config.php/
