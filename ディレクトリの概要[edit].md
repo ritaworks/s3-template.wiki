@@ -54,7 +54,7 @@ s3-template/
 ```html
 s3-template/
 ├── index.html
-├── user/
+└── user/
 ```
 
 **core**
