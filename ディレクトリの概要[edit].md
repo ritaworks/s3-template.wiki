@@ -27,16 +27,16 @@ s3-template/
 │                   ├── module/
 │                   │   └── ****.scss
 │                   ├── base/
-│                   │   ├── _base.scss
-│                   │   └── _cms.scss
+│                   │   ├── _base.scss[no-edit]
+│                   │   └── _cms.scss[no-edit]
 │                   ├── core/
-│                   │   ├── _class.scss
-│                   │   ├── _core.scss
-│                   │   ├── _float.scss
-│                   │   ├── _grid.scss
+│                   │   ├── _class.scss[no-edit]
+│                   │   ├── _core.scss[no-edit]
+│                   │   ├── _float.scss[no-edit]
+│                   │   ├── _grid.scss[no-edit]
 │                   │   └── mixins/
-│                   │       ├── _utility.scss
-│                   │       └── _grid-system.scss
+│                   │       ├── _utility.scss[no-edit]
+│                   │       └── _grid-system.scss[no-edit]
 │                   └── style/
 │                       ├── _common.scss
 │                       ├── _editor.scss
