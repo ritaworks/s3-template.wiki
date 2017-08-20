@@ -81,7 +81,7 @@ s3-template/
 ```
 
 ### js/jqueryライブラリ格納ディレクトリ
-js/jqueryライブラリを使用する際のjsファイルは以下のディレクトリに格納してください。
+js/jqueryライブラリを使用する際に必要なjsファイルは以下のディレクトリに格納してください。
 ```html
 s3-template/
 └── user/
@@ -89,6 +89,18 @@ s3-template/
         └── THEME-NAME/
             └── media/
                 └── js/
+```
+
+### js/jqueryを記載するファイル
+ライブラリなどではなくjs/jqueryを書きたい時は以下のファイルに書いてください。
+```html
+s3-template/
+└── user/
+    └── theme/
+        └── THEME-NAME/
+            └── media/
+                └── js/
+                    └── common.js/
 ```
 
 **core**
