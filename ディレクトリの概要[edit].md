@@ -53,6 +53,29 @@ s3-template/
 module/ = 毎回ではないが、よく使うjsやscssを格納しているファイル（必要に応じて使う）
 
 ## ディレクトリ説明
+### moduleディレクトリ
+毎回ではないが、よく使うjsやscssを格納しているファイル（必要に応じて使う）
+```html
+<!--js-->
+s3-template/
+└── user/
+    └── theme/
+        └── THEME-NAME/
+            └── media/
+                └── js/
+                    └── module/
+```
+```html
+<!--scss-->
+s3-template/
+└── user/
+    └── theme/
+        └── THEME-NAME/
+            └── media/
+                └── sass/
+                    └── module/
+```
+
 ### 画像格納ディレクトリ
 基本的にcssで指定する画像以外の画像は以下に格納する
 ```html
