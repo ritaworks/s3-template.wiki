@@ -52,28 +52,6 @@ s3-template/
 [no-edit] = 原則編集禁止<br>_ファイル名.scss = パーシャルファイル（CSSとしては吐き出されない、SCSSのimportで読み込むファイル。）
 
 ## ディレクトリ説明
-### moduleディレクトリ
-毎回ではないが、よく使うjsやscssを格納しているファイル（必要に応じて使う）
-```html
-<!--js-->
-s3-template/
-└── user/
-    └── theme/
-        └── THEME-NAME/
-            └── media/
-                └── js/
-                    └── module/
-```
-```html
-<!--scss-->
-s3-template/
-└── user/
-    └── theme/
-        └── THEME-NAME/
-            └── media/
-                └── sass/
-                    └── module/
-```
 
 ### 画像格納ディレクトリ
 基本的にcssで指定する画像以外の画像は以下に格納する
@@ -166,6 +144,28 @@ s3-template/
                         └── _variable.scss （_style.scssやcommon.scssで使う変数を指定するファイル）
 ```
 
+### moduleディレクトリ
+毎回ではないが、よく使うjsやscssを格納しているファイル（必要に応じて使う）
+```html
+<!--js-->
+s3-template/
+└── user/
+    └── theme/
+        └── THEME-NAME/
+            └── media/
+                └── js/
+                    └── module/
+```
+```html
+<!--scss-->
+s3-template/
+└── user/
+    └── theme/
+        └── THEME-NAME/
+            └── media/
+                └── sass/
+                    └── module/
+```
 
 ### base/について （原則編集禁止）
 _settings.scssで指定したフォント、フォントサイズ、リンク色、cmsのエディタ内のコンテンツ幅などの設定ファイルが格納されているフォルダになります。
