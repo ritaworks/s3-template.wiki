@@ -1,5 +1,5 @@
 ## ファイル構造
-```vbs
+```html
 s3-template/
 ├── index.html
 ├── user/
