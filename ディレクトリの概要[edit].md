@@ -56,6 +56,7 @@ s3-template/
 s3-template/
 └── user/
     └── media/
+        └── THEME-NAME/
 ```
 
 **core**
