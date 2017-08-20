@@ -51,6 +51,7 @@ s3-template/
 ```
 
 ## ディレクトリ説明
+基本的に使う画像は以下に格納する
 ```html
 s3-template/
 └── user/
