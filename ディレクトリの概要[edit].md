@@ -49,8 +49,7 @@ s3-template/
 ├── mac_root_relative
 └── README.md
 ```
-[no-edit] = 原則編集禁止<br>_ファイル名.scss = パーシャルファイル（CSSとしては吐き出されない、SCSSのimportで読み込むファイル。）<br>
-module/ = 毎回ではないが、よく使うjsやscssを格納しているファイル（必要に応じて使う）
+[no-edit] = 原則編集禁止<br>_ファイル名.scss = パーシャルファイル（CSSとしては吐き出されない、SCSSのimportで読み込むファイル。）
 
 ## ディレクトリ説明
 ### moduleディレクトリ
