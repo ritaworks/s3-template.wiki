@@ -53,8 +53,8 @@ s3-template/
 ## SASSディレクトリ説明
 ```html
 s3-template/
-├── index.html
 └── user/
+    └── media/
 ```
 
 **core**
