@@ -34,10 +34,24 @@ Xは任意の数
   <div class="col4 col12-tb">
     col4 col12-tb
   </div>
- </div>
+</div>
 ```
 
-その他説明は下記urlから確認してください。
+オフセット（余白を設定することもできます。）
+オフセットはcol{columns}-offsetで指定することができます。(タブレット以下はcol{columns}-{prefix}-offsetです)
+また、オフセットで指定する数値も全体のcolumnsの合計に含まれるので注意してください。
+```html
+<div class="row">
+  <div class="col5 col2-offset">
+    col5 col2-offset
+  </div>
+  <div class="col5">
+    col5
+  </div>
+</div>
+```
+
+その他説明は下記urlから確認してください。<br>
 [確認ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-grid/)
 
 ## float
