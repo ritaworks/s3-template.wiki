@@ -1,5 +1,5 @@
 ## ファイル構造
-```html
+```
 s3-template/
 ├── index.html
 ├── user/
@@ -18,7 +18,7 @@ s3-template/
 │           └── media/
 │               ├── img/
 │               ├── js/
-│               │   ├── <a href="#">common.js</a>
+│               │   ├── common.js
 │               │   └── [module/](https://github.com/ritaworks/s3-template/wiki/%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%81%AE%E6%A6%82%E8%A6%81%5Bedit%5D#module%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA)
 │               │       └── ****.js
 │               └── sass/
