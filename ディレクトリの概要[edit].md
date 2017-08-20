@@ -27,16 +27,16 @@ s3-template/
 │                   ├── module/
 │                   │   └── ****.scss
 │                   ├── base/
-│                   │   ├── _base.scss[no-edit]
-│                   │   └── _cms.scss[no-edit]
+│                   │   ├── _base.scss [no-edit]
+│                   │   └── _cms.scss [no-edit]
 │                   ├── core/
-│                   │   ├── _class.scss[no-edit]
-│                   │   ├── _core.scss[no-edit]
-│                   │   ├── _float.scss[no-edit]
-│                   │   ├── _grid.scss[no-edit]
+│                   │   ├── _class.scss [no-edit]
+│                   │   ├── _core.scss [no-edit]
+│                   │   ├── _float.scss [no-edit]
+│                   │   ├── _grid.scss [no-edit]
 │                   │   └── mixins/
-│                   │       ├── _utility.scss[no-edit]
-│                   │       └── _grid-system.scss[no-edit]
+│                   │       ├── _utility.scss [no-edit]
+│                   │       └── _grid-system.scss [no-edit]
 │                   └── style/
 │                       ├── _common.scss
 │                       ├── _editor.scss
@@ -49,6 +49,7 @@ s3-template/
 ├── mac_root_relative
 └── README.md
 ```
+[no-edit] = 原則編集禁止 _ファイル名.scss = パーシャルファイル（CSSとしては吐き出されない、SCSSのimportで読み込むファイル。）
 
 ## ディレクトリ説明
 ### 画像格納ディレクトリ
