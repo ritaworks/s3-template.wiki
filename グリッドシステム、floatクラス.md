@@ -76,7 +76,7 @@
 </div>
 ```
 
-下記に上記の設定[デモ](http://media-sweet.heteml.jp/test/template-example/demo01/index.html)を用意しましたので表示の確認をしてみてください。
+上記の設定[デモ](http://media-sweet.heteml.jp/test/template-example/demo01/index.html)を用意しましたので表示の確認をしてみてください。
 
 ### カラムを入れ子にした設定
 カラムを入れ子にしてカラムの中にカラムを設定することも可能です。
