@@ -16,8 +16,8 @@
   <tr>
     <th></th>
     <th>スマホ（480px以下）</th>
-    <th>タブレット（768px〜991px768px以下）</th>
-    <th>PC（992px〜1119px）</th>
+    <th>タブレット（768px以下）</th>
+    <th>PC（768px以上）</th>
   </tr>
   <tr>
     <td>class名prefix</td>
