@@ -1,89 +1,166 @@
-## グリッド
-.rowクラスで囲みます また、中の要素はclass=”col{columns}-{prefix}”で設定します。(PCはprefixの指定は不要) .rowの中のcolumnsは合計12です。12を超えたものに関しては下に落ちますので注意してください。
-（columnsの合計値/user/theme/THEME-NAME/media/sass/_settings.scssで変更可能です。）
-レスポンシブ時はコードの上にあるものがそのまま上になります。
+# グリッドシステム
+グリッドシステムは横幅を12等分にしたレイアウトのシステムです。12の振分けをいくつにするかでカラムが決まります。<br>
+例えば8:4の2カラムとか、3:6:3などの3カラムとかも簡単に作成できます。 また、ブレイクポイントが2箇所標準で設定されていて、各サイズでどのように表示するかも指定できます。<br>
+<p>※このグリッドシステムはcssフレームワークのbootstrapを元に作成しておりますので、わからない部分があればbootstrapの説明をwebで見ていただければと思います。<br>ただし、bootstrapと一部クラス名やPCファーストの書き方については相違がありますのでご注意ください。</p>
+
+## グリッドシステムのブレイクポイント
+### 2箇所のブレイクポイント
+ブレイクポイントは480px,768pxに用意されており480px以下、768px以下の2種類でレイアウトを切り替えることが可能です。<br>
+それぞれcol[数字]-[prefix]というクラスで指定することで該当のブレイクポイントでレイアウトを変更できます。それぞれで指定するクラス名は下記表を参照してください。<br>
+<p>※prefixとは日本語で「接頭辞」という意味で文字の先頭あたりに使われる特別な意味を持った言葉みたいな物らしいです。こちらだとspはsmartphone、tbはtabletの略で使われているものです。</p>
+
+### ブレイクポイント
+解像度ではなくブラウザの表示サイズが基準です。
+
+<table>
+  <tr>
+    <th></th>
+    <th>スマホ（480px以下）</th>
+    <th>タブレット（768px〜991px768px以下）</th>
+    <th>PC（992px〜1119px）</th>
+  </tr>
+  <tr>
+    <td>class名prefix</td>
+    <td>.col*-sp</td>
+    <td>.col*-tb</td>
+    <td>.col*</td>
+  </tr>
+  <tr>
+    <td>カラム数</td>
+    <td colspan="4">12</td>
+  </tr>
+</table>
+
+上記の設定は_settings.scssにて変更することもできます。
+
+## グリッドシステムの基本
+### レイアウト方法
+グリッドシステムを利用してレイアウトしていくためのルール
+```
+.container（固定枠）または.container-fluid（流動枠で外枠を設定）
+.rowで行を設定
+.col[数字]-[prefix]でカラムを設定
+[prefix]でブレイクポイントの接頭辞（spやtbなど）を指定。
+[数字]でカラムの幅を設定。基本prefixごとに合計で12になるように指定します。12以上になるといわゆるカラム落ちで表示されます。
+```
+分かりづらい部分もあるかもしれませんが、例えばPCサイズ以下で8:4の2カラムを設定したい場合は下記のようなソースになります。
+
+
 ```html
-<div class="row">
-  <div class="col1">
-    col1
+<!--設定例-->
+<div class="container">
+  <div class="row">
+    <div class="col8">text</div>
+    <div class="col4">text</div>
   </div>
-  <div class="col2">
-    col2
-  </div>
-  <div class="col3">
-    col3
-  </div>
-  <div class="col6">
-    col6
+</div>
+```
+タブレット時とスマホ時にcolの設定をしていないと、そのままPCのcolの指定が引き継がれるのも憶えておくと良いと思います。
+
+
+## グリッドシステムの様々な設定例
+### ブレイクポイントごとにカラムを設定
+例えばタブレットでは4カラム、スマホでは2カラムで表示したい場合などは複数クラスを指定することで設定できます。
+<br><br>
+![例](http://media-sweet.heteml.jp/test/template-example/images/img01.jpg)
+<br>
+```html
+<!--設定例-->
+<div class="container">
+  <div class="row">
+    <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
+    <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
+    <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
+    <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
   </div>
 </div>
 ```
 
-横幅がタブレット以下の指定はcolX-tbを、
-スマートフォン以下の指定はcoxX-spを指定してください。
-Xは任意の数
-基本はタブレット指定で構いません。
+下記に上記の設定[デモ](http://media-sweet.heteml.jp/test/template-example/demo01/index.html)を用意しましたので表示の確認をしてみてください。
+
+### カラムを入れ子にした設定
+カラムを入れ子にしてカラムの中にカラムを設定することも可能です。
+<br><br>
+![例](http://media-sweet.heteml.jp/test/template-example/images/img02.jpg)
+<br>
+
 ```html
+<!--設定例-->
 <div class="row">
-  <div class="col4 col12-tb">
-    col4 col12-tb
+  <div class="col9">Level 1: .col9
+    <div class="row">
+      <div class="col8">Level 2: .col8</div>
+      <div class="col4">Level 2: .col4</div>
+    </div>
   </div>
-  <div class="col4 col12-tb">
-    col4 col12-tb
-  </div>
-  <div class="col4 col12-tb">
-    col4 col12-tb
-  </div>
+  <div class="col3">Level 1: .col3</div>
 </div>
 ```
 
-オフセット（余白を設定することもできます。）
-オフセットはcol{columns}-offsetで指定することができます。(タブレット以下はcol{columns}-{prefix}-offsetです)
-また、オフセットで指定する数値も全体のcolumnsの合計に含まれるので注意してください。
+### カラムのオフセット
+途中に空欄を設けた形でカラムを設置することも可能です。
+<br><br>
+![例](http://media-sweet.heteml.jp/test/template-example/images/img03.jpg)
+<br>
 ```html
+<!--設定例-->
 <div class="row">
-  <div class="col5 col2-offset">
-    col5 col2-offset
-  </div>
-  <div class="col5">
-    col5
-  </div>
+  <div class="col4">.col4</div>
+  <div class="col4 col4-offset">.col4 .col4-offset</div>
 </div>
 ```
 
-その他説明は下記urlから確認してください。<br>
-[確認ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-grid/)
+### カラムの順序
+普通は先に記述したカラムが左にきますが、.col[数字]-push-[prefix]と.col[数字]-pull-[prefix]クラスを使うことで表示される順序を変更することができます。
+<br><br>
+![例](http://media-sweet.heteml.jp/test/template-example/images/img04.jpg)
+<br>
+```html
+<!--設定例-->
+<div class="row">
+ <div class="col9 col3-push">.col9 .col3-push</div>
+ <div class="col3 col9-pull">.col3 .col9-pull</div>
+</div>
+```
 
-## float
-.floatは２つ以上の要素を横に並べる際に使います。<br>
-.left-boxは左に寄せるためのクラスです。<br>
-.right-boxは右に寄せるためのクラスです。<br>
-レスポンシブ時はコードの順番によって上下の関係が決まります。
 
+
+## floatシステム
+floatシステムを利用してレイアウトしていくためのルール
+* .floatは２つ以上の要素を横に並べる際に使います。<br>
+* .left-boxは左に寄せるためのクラスです。<br>
+* .right-boxは右に寄せるためのクラスです。<br>
+* レスポンシブ時はコードの順番によって上下の関係が決まります。
+* 横幅のサイズ指定は直接styleでタグに指定してください。
+* タブレット以下の時には自動的に1カラムになるようになっております。
+
+2カラムの場合の例は以下になります。
+各スタイルの横幅を変えることで比率を変えることができます。
 ```html
 <div class="float">
-  <div class="left-box" style="width: 325px;">
-    <img src="https://placehold.jp/3d4070/ffffff/325x200.png?text=.left-box" alt="" class=="w100">
+  <div class="left-box" style="width: 315px;">
+    .left-box
   </div>
-  <div class="right-box bg-red" style="width: 665px;">
-    <p>.right-box</p>
+  <div class="right-box" style="width: 665px;">
+    .right-box
   </div>
 </div>
 ```
+[デモ](http://media-sweet.heteml.jp/test/template-example/demo02/index.html)
 
 また、３つ以上のものを並べることも可能です。<br>
 同方向のfloatを当てる場合はmarginを使い、余白を作成してください。
 ```html
 <div class="float">
   <div class="left-box mr25" style="width: 325px;">
-    <img src="https://placehold.jp/3d4070/ffffff/325x200.png?text=.left-box" alt="" class=="w100">
+    .left-box
   </div>
-  <div class="left-box bg-red" style="width: 315px;">
-    <p>.left-box</p>
+  <div class="left-box" style="width: 315px;">
+    .left-box
   </div>
   <div class="right-box" style="width: 315px;">
-    <p>.right-box</p>
+    .right-box
   </div>
 </div>
 ```
-[確認ページに飛びます](http://media-sweet.heteml.jp/test/template-example/s3-template-float/)
+[デモ](http://media-sweet.heteml.jp/test/template-example/demo03/index.html)
