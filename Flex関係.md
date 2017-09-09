@@ -84,7 +84,7 @@ display: flex;
 ```
 
 ### .fw--xxx
-```css(import.css)
+```css
 .fw--nowrap {
   flex-wrap: nowrap
 }
