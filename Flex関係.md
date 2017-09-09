@@ -138,4 +138,10 @@ display: flex;
 
 .flex以外の上記クラスについては.fXXpx等と同様-tb,-spをつけたクラスを用意しています。
 
-###
+###　使用例
+```html
+<div class="flex jc--between fd--column-tb">
+  <div style="width: 300px;">left</div>
+  <div style="width: 500px;">right</div>
+</div>
+```
