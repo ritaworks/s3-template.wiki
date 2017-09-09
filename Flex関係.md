@@ -58,7 +58,7 @@ display: flex;
 @include flex; //または
 @include flex();
 
-値を変更する場合
+//値を変更する場合
 @include flex(column,　nowrap,　space-between,　center); //全て指定する場合
 @include flex($f-wrap: nowrap); //個別に指定する場合
 @include flex($f-direction: column,　$f-wrap: wrap); //複数指定も可能
