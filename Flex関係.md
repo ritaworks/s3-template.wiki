@@ -66,14 +66,14 @@ display: flex;
 
 ## mixin関係のクラスについて
 ### .flex
-```sass(class.scss)
+```sass
 .flex {
   @include flex;
 }
 ```
 
 ### .fd--xxx(flex-direction)
-```css(import.css)
+```css
 .fd--row {
   flex-direction: row
 }
@@ -83,7 +83,7 @@ display: flex;
 }
 ```
 
-### .fw--xxx(flex-wrap)
+### .fw--xxx
 ```css(import.css)
 .fw--nowrap {
   flex-wrap: nowrap
@@ -95,7 +95,7 @@ display: flex;
 ```
 
 ### .jc--xxx(justify-content)
-```css(import.css)
+```css
 .jc--start {
   justify-content: flex-start
 }
@@ -122,7 +122,7 @@ display: flex;
 ```
 
 ### .ai--xxx(align-items)
-```css(import.css)
+```css
 .ai--start {
   align-items: flex-start
 }
