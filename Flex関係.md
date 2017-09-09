@@ -65,3 +65,77 @@ display: flex;
 ```
 
 ## mixin関係のクラスについて
+### .flex
+```sass(class.scss)
+.flex {
+  @include flex;
+}
+```
+
+### .fd--xxx(flex-direction)
+```css(import.css)
+.fd--row {
+  flex-direction: row
+}
+
+.fd--column {
+  flex-direction: column
+}
+```
+
+### .fw--xxx(flex-wrap)
+```css(import.css)
+.fw--nowrap {
+  flex-wrap: nowrap
+}
+
+.fw--wrap {
+  flex-wrap: wrap
+}
+```
+
+### .jc--xxx(justify-content)
+```css(import.css)
+.jc--start {
+  justify-content: flex-start
+}
+
+.jc--end {
+  justify-content: flex-end
+}
+
+.jc--center {
+  justify-content: center
+}
+
+.jc--between {
+  justify-content: space-between
+}
+
+.jc--around {
+  justify-content: space-around
+}
+
+.jc--evenly {
+  justify-content: space-evenly
+}
+```
+
+### .ai--xxx(align-items)
+```css(import.css)
+.ai--start {
+  align-items: flex-start
+}
+
+.ai--end {
+  align-items: flex-end
+}
+
+.ai--center {
+  align-items: center
+}
+```
+
+.flex以外の上記クラスについては.fXXpx等と同様-tb,-spをつけたクラスを用意しています。
+
+###
