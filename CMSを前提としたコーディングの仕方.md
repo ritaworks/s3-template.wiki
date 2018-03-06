@@ -91,9 +91,9 @@
   <tr>
     <th>お問い合わせ種別</th>
     <td>
-　　　　　　　　　　<label><input type="radio" id="FORM_INPUT_INQ04_0">資料請求</label>
-　　　　　　　　　　<label><input type="radio" id="FORM_INPUT_INQ04_1">ご質問</label>
-     <label><input type="radio" id="FORM_INPUT_INQ04_2">その他</label>
+　　　　　　　　　　<input type="radio" id="FORM_INPUT_INQ04_0"><label for="FORM_INPUT_INQ04_0">資料請求</label>
+　　　　　　　　　　<input type="radio" id="FORM_INPUT_INQ04_1"><label for="FORM_INPUT_INQ04_1">ご質問</label>
+     <input type="radio" id="FORM_INPUT_INQ04_2"><label for="FORM_INPUT_INQ04_2">その他</label>
     </td>
   </tr>
   <tr>
