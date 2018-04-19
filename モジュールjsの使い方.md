@@ -11,6 +11,6 @@
   <dd>内容</dd>
 </dl>```
 上記の様なhtmlで内容をアコーディオンで表示したい場合
-```javascript
+```html
 $('.accordion-box dt').accordion();
 ```
