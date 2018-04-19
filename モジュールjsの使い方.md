@@ -14,7 +14,9 @@
 ```
 上記の様なhtmlで内容をアコーディオンで表示したい場合
 ```javascript
-$('.accordion-box dt').accordion();
+$(function(){
+  $('.accordion-box dt').accordion();
+}
 ```
 を記述するとアコーディオンを実装できます。
 
@@ -47,7 +49,9 @@ $('.accordion-box dt').accordion();
 ```
 上記の様なhtmlでlatestを実行した際に
 ```javascript
-$('.news-list').latestClass();
+$(function(){
+  $('.news-list').latestClass();
+}
 ```
 を記述すると以下のようになります。（2018/4/19実行）
 ```html
