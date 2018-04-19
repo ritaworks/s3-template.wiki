@@ -10,4 +10,4 @@
 - [Sassの書き方・使い方](https://github.com/ritaworks/s3-template/wiki/Sass%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9 "Sassの書き方・使い方")
 - [Sass運用ルール](https://github.com/natrin/s3-template/wiki/sass%E9%81%8B%E7%94%A8%E3%83%AB%E3%83%BC%E3%83%AB)
 - [CMSを前提としたコーディングの仕方](https://github.com/natrin/s3-template/wiki/CMSを前提としたコーディングの仕方 "CMSを前提としたコーディングの仕方")
-- [モジュールjsの使い方](https://github.com/natrin/s3-template/wiki/モジュールjs "モジュールjsの使い方")
+- [モジュールjsの使い方](https://github.com/ritaworks/s3-template/wiki/%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%ABjs%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9 "モジュールjsの使い方")
