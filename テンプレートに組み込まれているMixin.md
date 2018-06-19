@@ -1,4 +1,5 @@
-/sass/core/mixins/_utility.scssに記載しています。
+mixinは/sass/core/mixins/_utility.scssに記載しています。<br>
+以下に記載していないものに関しては、あまり使わないです。
 
 # clearfix
 ## 概要
