@@ -16,7 +16,7 @@
 ```javascript
 $(function(){
   $('.accordion-box dt').accordion();
-}
+});
 ```
 を記述するとアコーディオンを実装できます。
 
