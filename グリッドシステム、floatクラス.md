@@ -62,7 +62,7 @@
 ### ブレイクポイントごとにカラムを設定
 例えばタブレットでは4カラム、スマホでは2カラムで表示したい場合などは複数クラスを指定することで設定できます。
 <br><br>
-![例](http://media-sweet.heteml.jp/test/template-example/images/img01.jpg)
+![例](http://media-sweet.heteml.net/test/template-example/images/img01.jpg)
 <br>
 ```html
 <!--設定例-->
@@ -76,12 +76,12 @@
 </div>
 ```
 
-上記の設定[デモ](http://media-sweet.heteml.jp/test/template-example/demo01/index.html)を用意しましたので表示の確認をしてみてください。
+上記の設定[デモ](http://media-sweet.heteml.net/test/template-example/demo01/index.html)を用意しましたので表示の確認をしてみてください。
 
 ### カラムを入れ子にした設定
 カラムを入れ子にしてカラムの中にカラムを設定することも可能です。
 <br><br>
-![例](http://media-sweet.heteml.jp/test/template-example/images/img02.jpg)
+![例](http://media-sweet.heteml.net/test/template-example/images/img02.jpg)
 <br>
 
 ```html
@@ -100,7 +100,7 @@
 ### カラムのオフセット
 途中に空欄を設けた形でカラムを設置することも可能です。
 <br><br>
-![例](http://media-sweet.heteml.jp/test/template-example/images/img03.jpg)
+![例](http://media-sweet.heteml.net/test/template-example/images/img03.jpg)
 <br>
 ```html
 <!--設定例-->
@@ -113,7 +113,7 @@
 ### カラムの順序
 普通は先に記述したカラムが左にきますが、.col[数字]-push-[prefix]と.col[数字]-pull-[prefix]クラスを使うことで表示される順序を変更することができます。
 <br><br>
-![例](http://media-sweet.heteml.jp/test/template-example/images/img04.jpg)
+![例](http://media-sweet.heteml.net/test/template-example/images/img04.jpg)
 <br>
 ```html
 <!--設定例-->
@@ -146,7 +146,7 @@ floatクラスを利用してレイアウトしていくためのルール
   </div>
 </div>
 ```
-[デモ](http://media-sweet.heteml.jp/test/template-example/demo02/index.html)
+[デモ](http://media-sweet.heteml.net/test/template-example/demo02/index.html)
 
 また、３つ以上のものを並べることも可能です。<br>
 同方向のfloatを当てる場合はmarginを使い、余白を作成してください。
@@ -163,4 +163,4 @@ floatクラスを利用してレイアウトしていくためのルール
   </div>
 </div>
 ```
-[デモ](http://media-sweet.heteml.jp/test/template-example/demo03/index.html)
+[デモ](http://media-sweet.heteml.net/test/template-example/demo03/index.html)
