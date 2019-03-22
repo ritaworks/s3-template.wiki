@@ -80,3 +80,7 @@ $(function(){
 - month : false or false<br>
 デフォルト: false<br>
 diff_numを日数ではなく月数として扱う
+
+##タブ切り替え
+
+`https://github.com/rin316/jquery.tab/blob/gh-pages/jquery.tab.js`
