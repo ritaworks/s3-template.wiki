@@ -82,5 +82,5 @@ $(function(){
 diff_numを日数ではなく月数として扱う
 
 ## タブ切り替え
-
+### 使い方（公式サイト）
 [https://github.com/rin316/jquery.tab/blob/gh-pages/jquery.tab.js](https://github.com/rin316/jquery.tab/blob/gh-pages/jquery.tab.js)
