@@ -51,7 +51,7 @@ $(function(){
 ```javascript
 $(function(){
   $('.news-list').latestClass();
-}
+});
 ```
 を記述すると以下のようになります。（2018/4/19実行）
 ```html
