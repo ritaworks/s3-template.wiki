@@ -8,7 +8,7 @@ mixinは/sass/core/mixins/_utility.scssに記載しています。<br>
 ### コンパイル前
 ```scss
 div {
-  @include clearfix();
+  @include clearfix;
 }
 ```
 ### コンパイル後
