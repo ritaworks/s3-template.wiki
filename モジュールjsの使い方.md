@@ -86,3 +86,77 @@ diff_numを日数ではなく月数として扱う
 [https://github.com/rin316/jquery.tab/blob/gh-pages/jquery.tab.js](https://github.com/rin316/jquery.tab/blob/gh-pages/jquery.tab.js)
 ### デモサイト
 [http://rin316.github.com/jquery.tab/](http://rin316.github.com/jquery.tab/)
+
+## タブ切り替え(2020/01/27)
+
+### 概要
+
+タブ機能にて使用されることを想定したプラグインです。
+
+### 使い方
+
+■タブリストの親要素に対して下記jsを出力すると動作します。
+
+```javascript
+$('.news-tab').tab();
+```
+
+■競合回避のためタブリストのa要素に設定するhref属性はdata-href要素にする必要があります。
+タブリストソースコード例
+
+```html
+<ul class="news-tab -sub mb15">
+  <li><a data-href="#tab01">全て</a></li>
+  <li><a data-href="#tab02">タブ1</a></li>
+  <li><a data-href="#tab03">タブ2</a></li>
+</ul>
+```
+記data-hrefがクリックされた際に、クリックされたdata-hrefと同様のIDを持つ要素が表示され、その他のIDを持つ要素が非表示になります。
+
+■外部ページからのリンクについて
+
+```html
+<a href="/news/index.html#tab02"></a>
+```
+上記のようにリンクを設定すると該当のタブを開いた状態でページをリンクさせることができます。
+
+###パラメータ
+現在以下のパラメータが使用できます。
+
+```javascript
+$('.news-tab').tab({
+  position: 400,
+  pager: true
+});
+```
+
+■position
+外部ページからリンクする際にリンクする高さpx単位で調整できます。(デフォルトはタブリストの真上)
+
+■PAGER
+trueを設定した場合、CMSのPAGERのリンク先に#"タブID名"tabと入力すれば設定されたタブが開く。
+ソースコード例
+```html
+<div id="tab01">
+  <p class="pager">
+    {% PREV_PAGER %}
+    <a href="{% PREV_PAGER_URL %}#tab02tab" class="prev">
+      <i class="mdi mdi-chevron-left"></i>
+    </a>
+    {% /PREV_PAGER %}
+    {% PAGER %}
+    {% PAGER_LINKS LIMIT='4' %}{% SELECTED_PAGER %}
+    <span>{% CURRENT_PAGER_NO %}</span>
+    {% /SELECTED_PAGER %}{% UNSELECT_PAGER %}
+    <a href="{% CURRENT_PAGER_URL %}#tab02tab">{% CURRENT_PAGER_NO %}</a>
+    {% /UNSELECT_PAGER %} {% /PAGER_LINKS %}{% /PAGER %} {% NEXT_PAGER %}
+    <a href="{% NEXT_PAGER_URL %}#tab02tab" class="next">
+      <i class="mdi mdi-chevron-right"></i>
+    </a>
+    {% /NEXT_PAGER %}{% /NEWSAREA %}
+  </p>
+</div>
+```
+
+### デモサイト
+[http://parts-template2.light-cms.com/javascript/test0001.html](http://parts-template2.light-cms.com/javascript/test0001.html)
