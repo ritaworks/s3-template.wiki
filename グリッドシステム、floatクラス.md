@@ -63,7 +63,6 @@
 例えばタブレットでは4カラム、スマホでは2カラムで表示したい場合などは複数クラスを指定することで設定できます。
 <br><br>
 ![例](http://media-sweet.heteml.net/test/template-example/images/img01.jpg)
-![img02](https://user-images.githubusercontent.com/52773675/76072076-b0af2900-5fda-11ea-8565-2a6dd003c856.jpg)
 <br>
 ```html
 <!--設定例-->
