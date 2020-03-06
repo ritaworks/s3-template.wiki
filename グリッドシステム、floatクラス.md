@@ -62,7 +62,7 @@
 ### ブレイクポイントごとにカラムを設定
 例えばタブレットでは4カラム、スマホでは2カラムで表示したい場合などは複数クラスを指定することで設定できます。
 <br><br>
-![例](http://media-sweet.heteml.net/test/template-example/images/img01.jpg)
+![例](https://user-images.githubusercontent.com/26105568/76072304-126f9300-5fdb-11ea-8e9e-afc33292552a.jpg)
 <br>
 ```html
 <!--設定例-->
@@ -81,7 +81,7 @@
 ### カラムを入れ子にした設定
 カラムを入れ子にしてカラムの中にカラムを設定することも可能です。
 <br><br>
-![例](http://media-sweet.heteml.net/test/template-example/images/img02.jpg)
+![例](https://user-images.githubusercontent.com/26105568/76072310-13082980-5fdb-11ea-9bfc-54ef9d664f0a.jpg)
 <br>
 
 ```html
@@ -100,7 +100,7 @@
 ### カラムのオフセット
 途中に空欄を設けた形でカラムを設置することも可能です。
 <br><br>
-![例](http://media-sweet.heteml.net/test/template-example/images/img03.jpg)
+![例](https://user-images.githubusercontent.com/26105568/76072311-14395680-5fdb-11ea-939b-f988b39e3127.jpg)
 <br>
 ```html
 <!--設定例-->
@@ -113,7 +113,7 @@
 ### カラムの順序
 普通は先に記述したカラムが左にきますが、.col[数字]-push-[prefix]と.col[数字]-pull-[prefix]クラスを使うことで表示される順序を変更することができます。
 <br><br>
-![例](http://media-sweet.heteml.net/test/template-example/images/img04.jpg)
+![例](https://user-images.githubusercontent.com/26105568/76072312-14395680-5fdb-11ea-87d9-80e23d5d4046.jpg)
 <br>
 ```html
 <!--設定例-->
