@@ -13,22 +13,22 @@
 解像度ではなくブラウザの表示サイズが基準です。
 
 <table>
-  <tr>
-    <th></th>
-    <th>スマホ（480px以下）</th>
-    <th>タブレット（768px以下）</th>
-    <th>PC（769px以上）</th>
-  </tr>
-  <tr>
-    <td>class名prefix</td>
-    <td>.col*-sp</td>
-    <td>.col*-tb</td>
-    <td>.col*</td>
-  </tr>
-  <tr>
-    <td>カラム数</td>
-    <td colspan="4">12</td>
-  </tr>
+    <tr>
+        <th></th>
+        <th>スマホ（480px以下）</th>
+        <th>タブレット（768px以下）</th>
+        <th>PC（769px以上）</th>
+    </tr>
+    <tr>
+        <td>class名prefix</td>
+        <td>.col*-sp</td>
+        <td>.col*-tb</td>
+        <td>.col*</td>
+    </tr>
+    <tr>
+        <td>カラム数</td>
+        <td colspan="4">12</td>
+    </tr>
 </table>
 
 上記の設定は_settings.scssにて変更することもできます。
@@ -49,10 +49,10 @@
 ```html
 <!--設定例-->
 <div class="container">
-  <div class="row">
-    <div class="col8">text</div>
-    <div class="col4">text</div>
-  </div>
+    <div class="row">
+        <div class="col8">text</div>
+        <div class="col4">text</div>
+    </div>
 </div>
 ```
 タブレット時とスマホ時にcolの設定をしていないと、そのままPCのcolの指定が引き継がれるのも憶えておくと良いと思います。
@@ -62,64 +62,64 @@
 ### ブレイクポイントごとにカラムを設定
 例えばタブレットでは4カラム、スマホでは2カラムで表示したい場合などは複数クラスを指定することで設定できます。
 <br><br>
-![例](http://media-sweet.heteml.net/test/template-example/images/img01.jpg)
+![例](http://media-sweet.heteml.jp/test/template-example/images/img01.jpg)
 <br>
 ```html
 <!--設定例-->
 <div class="container">
-  <div class="row">
-    <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
-    <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
-    <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
-    <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
-  </div>
+    <div class="row">
+        <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
+        <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
+        <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
+        <div class="col3-tb col6-sp">.col3-tb .col6-sp</div>
+    </div>
 </div>
 ```
 
-上記の設定[デモ](http://media-sweet.heteml.net/test/template-example/demo01/index.html)を用意しましたので表示の確認をしてみてください。
+上記の設定[デモ](http://media-sweet.heteml.jp/test/template-example/demo01/index.html)を用意しましたので表示の確認をしてみてください。
 
 ### カラムを入れ子にした設定
 カラムを入れ子にしてカラムの中にカラムを設定することも可能です。
 <br><br>
-![例](http://media-sweet.heteml.net/test/template-example/images/img02.jpg)
+![例](http://media-sweet.heteml.jp/test/template-example/images/img02.jpg)
 <br>
 
 ```html
 <!--設定例-->
 <div class="row">
-  <div class="col9">Level 1: .col9
-    <div class="row">
-      <div class="col8">Level 2: .col8</div>
-      <div class="col4">Level 2: .col4</div>
+    <div class="col9">Level 1: .col9
+        <div class="row">
+            <div class="col8">Level 2: .col8</div>
+            <div class="col4">Level 2: .col4</div>
+        </div>
     </div>
-  </div>
-  <div class="col3">Level 1: .col3</div>
+    <div class="col3">Level 1: .col3</div>
 </div>
 ```
 
 ### カラムのオフセット
 途中に空欄を設けた形でカラムを設置することも可能です。
 <br><br>
-![例](http://media-sweet.heteml.net/test/template-example/images/img03.jpg)
+![例](http://media-sweet.heteml.jp/test/template-example/images/img03.jpg)
 <br>
 ```html
 <!--設定例-->
 <div class="row">
-  <div class="col4">.col4</div>
-  <div class="col4 col4-offset">.col4 .col4-offset</div>
+    <div class="col4">.col4</div>
+    <div class="col4 col4-offset">.col4 .col4-offset</div>
 </div>
 ```
 
 ### カラムの順序
 普通は先に記述したカラムが左にきますが、.col[数字]-push-[prefix]と.col[数字]-pull-[prefix]クラスを使うことで表示される順序を変更することができます。
 <br><br>
-![例](http://media-sweet.heteml.net/test/template-example/images/img04.jpg)
+![例](http://media-sweet.heteml.jp/test/template-example/images/img04.jpg)
 <br>
 ```html
 <!--設定例-->
 <div class="row">
- <div class="col9 col3-push">.col9 .col3-push</div>
- <div class="col3 col9-pull">.col3 .col9-pull</div>
+    <div class="col9 col3-push">.col9 .col3-push</div>
+    <div class="col3 col9-pull">.col3 .col9-pull</div>
 </div>
 ```
 
@@ -138,29 +138,29 @@ floatクラスを利用してレイアウトしていくためのルール
 各スタイルの横幅を変えることで比率を変えることができます。
 ```html
 <div class="float">
-  <div class="left-box" style="width: 315px;">
-    .left-box
-  </div>
-  <div class="right-box" style="width: 665px;">
-    .right-box
-  </div>
+    <div class="left-box" style="width: 315px;">
+        .left-box
+    </div>
+    <div class="right-box" style="width: 665px;">
+        .right-box
+    </div>
 </div>
 ```
-[デモ](http://media-sweet.heteml.net/test/template-example/demo02/index.html)
+[デモ](http://media-sweet.heteml.jp/test/template-example/demo02/index.html)
 
 また、３つ以上のものを並べることも可能です。<br>
 同方向のfloatを当てる場合はmarginを使い、余白を作成してください。
 ```html
 <div class="float">
-  <div class="left-box mr25" style="width: 325px;">
-    .left-box
-  </div>
-  <div class="left-box" style="width: 315px;">
-    .left-box
-  </div>
-  <div class="right-box" style="width: 315px;">
-    .right-box
-  </div>
+    <div class="left-box mr25" style="width: 325px;">
+        .left-box
+    </div>
+    <div class="left-box" style="width: 315px;">
+        .left-box
+    </div>
+    <div class="right-box" style="width: 315px;">
+        .right-box
+    </div>
 </div>
 ```
-[デモ](http://media-sweet.heteml.net/test/template-example/demo03/index.html)
+[デモ](http://media-sweet.heteml.jp/test/template-example/demo03/index.html)
