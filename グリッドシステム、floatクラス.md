@@ -62,8 +62,7 @@
 ### ブレイクポイントごとにカラムを設定
 例えばタブレットでは4カラム、スマホでは2カラムで表示したい場合などは複数クラスを指定することで設定できます。
 <br><br>
-![例](https://media-sweet.heteml.net/test/template-example/images/img01.jpg)
-![例](https://kodomo-silyokudou.jp/user/media/kodomo-silyokudou/page/donation/img01.jpg)
+![例](http://media-sweet.heteml.net/test/template-example/images/img01.jpg)
 <br>
 ```html
 <!--設定例-->
