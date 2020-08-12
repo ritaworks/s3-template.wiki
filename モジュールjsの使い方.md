@@ -77,7 +77,7 @@ $(function(){
 - separator : 文字列<br>
 デフォルト： "."<br>
 日付の区切り文字<br><br>
-- month : false or false<br>
+- month : true or false<br>
 デフォルト: false<br>
 diff_numを日数ではなく月数として扱う
 
