@@ -126,7 +126,12 @@ $('.news-tab').tab();
 ```javascript
 $('.news-tab').tab({
   position: 400,
-  pager: true
+  pager: true,
+
+//追加200825
+  pcHeaderFixed: 100,
+  tbHeaderFixed: 60,
+  spHeaderFixed: 60
 });
 ```
 
@@ -157,6 +162,9 @@ trueを設定した場合、CMSのPAGERのリンク先に#"タブID名"tabと入
   </p>
 </div>
 ```
+
+■pcHeaderFixed / tbHeaderFixed / spHeaderFixed
+ヘッダー固定の時にヘッダー高さ指定
 
 ### デモサイト
 [http://parts-template2.light-cms.com/javascript/test0001.html](http://parts-template2.light-cms.com/javascript/test0001.html)
