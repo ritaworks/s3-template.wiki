@@ -125,13 +125,19 @@ $('.news-tab').tab();
 
 ```javascript
 $('.news-tab').tab({
+  // スクロール位置調整
   position: 400,
+
+  // お知らせ等ページャー使用時
   pager: true,
 
-//追加200825
-  pcHeaderFixed: 100,
-  tbHeaderFixed: 60,
-  spHeaderFixed: 60
+  // レスポンス位置調整
+  PC_WIDTH: 1000,
+  SP_WIDTH: 999,
+
+  // ヘッダー高さ指定
+  PC_Fixed: 100,
+  SP_Fixed: 60
 });
 ```
 
@@ -163,7 +169,7 @@ trueを設定した場合、CMSのPAGERのリンク先に#"タブID名"tabと入
 </div>
 ```
 
-■pcHeaderFixed / tbHeaderFixed / spHeaderFixed
+■PC_Fixed / SP_Fixed
 ヘッダー固定の時にヘッダー高さ指定
 
 ### デモサイト
